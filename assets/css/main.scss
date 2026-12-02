@@ -725,8 +725,14 @@ body.club-home {
   margin-bottom: .5rem;
 }
 
+.join-cta .btn:disabled {
+  background-color: #e5e7eb;
+  color: #374151;
+  cursor: not-allowed;
+}
+
 .join-cta p {
-  margin-bottom: 1rem;
+  margin-bottom: 0;
   color: var(--mkbc-muted);
 }
 

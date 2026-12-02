@@ -439,8 +439,8 @@ classes: wide club-home
     </figure>
     <div class="join-cta">
       <h3>Membership Form</h3>
-      <p>Submit the form to join MKBC and receive club updates from the officers.</p>
-      <a class="btn btn--primary" href="https://forms.gle/jGPDGz8vXFUjM6E88">Open Membership Form</a>
+      <button type="button" class="btn btn--primary" disabled aria-describedby="membership-form-status">Open Membership Form</button>
+      <p id="membership-form-status">Fall 2026 membership applications are closed.</p>
     </div>
   </div>
 </section>
