@@ -2,118 +2,10 @@
   "location": "Cooke Hall 325",
   "activity": "Open Play Badminton",
   "timezone": "America/Chicago",
-  "week_start": "2026-12-21",
-  "week_end": "2027-01-03",
-  "scraped_at": "2026-12-27T11:56:17-06:00",
+  "week_start": "2026-12-28",
+  "week_end": "2027-01-10",
+  "scraped_at": "2026-12-28T16:14:24-06:00",
   "schedule": [
-    {
-      "date": "2026-12-21",
-      "day": "Mon",
-      "intervals": [
-        {
-          "start": "05:45",
-          "end": "20:00"
-        }
-      ],
-      "reservations": [
-        {
-          "start": "05:45",
-          "end": "20:00",
-          "type": "open_play"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-22",
-      "day": "Tue",
-      "intervals": [
-        {
-          "start": "05:45",
-          "end": "20:00"
-        }
-      ],
-      "reservations": [
-        {
-          "start": "05:45",
-          "end": "20:00",
-          "type": "open_play"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-23",
-      "day": "Wed",
-      "intervals": [
-        {
-          "start": "05:45",
-          "end": "20:00"
-        }
-      ],
-      "reservations": [
-        {
-          "start": "05:45",
-          "end": "20:00",
-          "type": "open_play"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-24",
-      "day": "Thu",
-      "intervals": [
-        {
-          "start": "10:00",
-          "end": "16:00"
-        }
-      ],
-      "reservations": [
-        {
-          "start": "10:00",
-          "end": "16:00",
-          "type": "open_play"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-25",
-      "day": "Fri",
-      "intervals": [],
-      "reservations": []
-    },
-    {
-      "date": "2026-12-26",
-      "day": "Sat",
-      "intervals": [
-        {
-          "start": "10:00",
-          "end": "16:00"
-        }
-      ],
-      "reservations": [
-        {
-          "start": "10:00",
-          "end": "16:00",
-          "type": "open_play"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-27",
-      "day": "Sun",
-      "intervals": [
-        {
-          "start": "12:00",
-          "end": "17:00"
-        }
-      ],
-      "reservations": [
-        {
-          "start": "12:00",
-          "end": "17:00",
-          "type": "open_play"
-        }
-      ]
-    },
     {
       "date": "2026-12-28",
       "day": "Mon",
@@ -196,6 +88,125 @@
     },
     {
       "date": "2027-01-03",
+      "day": "Sun",
+      "intervals": [
+        {
+          "start": "12:00",
+          "end": "17:00"
+        }
+      ],
+      "reservations": [
+        {
+          "start": "12:00",
+          "end": "17:00",
+          "type": "open_play"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "day": "Mon",
+      "intervals": [
+        {
+          "start": "05:45",
+          "end": "20:00"
+        }
+      ],
+      "reservations": [
+        {
+          "start": "05:45",
+          "end": "20:00",
+          "type": "open_play"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "day": "Tue",
+      "intervals": [
+        {
+          "start": "05:45",
+          "end": "20:00"
+        }
+      ],
+      "reservations": [
+        {
+          "start": "05:45",
+          "end": "20:00",
+          "type": "open_play"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "day": "Wed",
+      "intervals": [
+        {
+          "start": "05:45",
+          "end": "20:00"
+        }
+      ],
+      "reservations": [
+        {
+          "start": "05:45",
+          "end": "20:00",
+          "type": "open_play"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "day": "Thu",
+      "intervals": [
+        {
+          "start": "05:45",
+          "end": "20:00"
+        }
+      ],
+      "reservations": [
+        {
+          "start": "05:45",
+          "end": "20:00",
+          "type": "open_play"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "day": "Fri",
+      "intervals": [
+        {
+          "start": "05:45",
+          "end": "20:00"
+        }
+      ],
+      "reservations": [
+        {
+          "start": "05:45",
+          "end": "20:00",
+          "type": "open_play"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-09",
+      "day": "Sat",
+      "intervals": [
+        {
+          "start": "10:00",
+          "end": "16:00"
+        }
+      ],
+      "reservations": [
+        {
+          "start": "10:00",
+          "end": "16:00",
+          "type": "open_play"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-10",
       "day": "Sun",
       "intervals": [
         {
